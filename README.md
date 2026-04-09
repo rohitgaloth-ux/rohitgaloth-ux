@@ -87,7 +87,6 @@ I’m a results-driven Full-Stack Developer with hands-on experience building **
 
 - Strengthening **DSA & system design**
 - Building **production-level full-stack projects**
-- Improving **ATS-optimized resumes and interview readiness**
 - Exploring **modern frontend animations and interactive UI**
 
 ---
